@@ -1,0 +1,7 @@
+langchain
+langchain-google-genai
+langgraph
+pydantic
+python-dotenv
+termcolor
+graphviz
